@@ -52,22 +52,22 @@ public class Main {
                          c.showStudents(StudentsCourse);
                          break;
                     case 2:
-                         float averageGrade = c.calculateCourseAverage(StudentsCourse);
+                         float averageGrade = c.CalculateCourseAverage(StudentsCourse);
                          System.out.println("The course average grade is: " + averageGrade);
                          break;
                     case 3:
-                         int notaMasAlta = c.CalculoNotaMasAlta(CursoAlumnos);
-                         String alumnoNotaMasAlta = c.BuscarAlumnoNotaMasAlta(CursoAlumnos, notaMasAlta);
+                         int highestGrade = c.CalculateHighestGrade(StudentsCourse);
+                         String studentWithHiguestGrade= c.FindStudentWithHiguestGrade(StudentsCourse, highestGrade);
                          System.out.println(
-                                   "La nota mas alta del curso es: " + notaMasAlta + " del alumno: "
-                                             + alumnoNotaMasAlta);
+                                   "The highest grade in the course is: " + higuestGrade + " of the student: "
+                                             + studentWithHiguestGrade);
                          break;
                     case 4:
-                         int notaMasBaja = c.CalculoNotaMasBaja(CursoAlumnos);
-                         String alumnoNotaMasBaja = c.BuscarAlumnoNotaMasBaja(CursoAlumnos, notaMasBaja);
+                         int lowestGrade= c.CalculateLowestGrade(StudentsCourse);
+                         String studentWithLowestGrade = c.FindStudentWithLowestGrade(StudentsCourse,lowestGrade );
                          System.out.println(
-                                   "La nota mas baja del curso es : " + notaMasBaja + " del alumno: "
-                                             + alumnoNotaMasBaja);
+                                   "The lowest grade in the course is : " + lowestGrade + " of the student: "
+                                             + studentWithLowestGrade);
                          break;
                     case 5:
                          List<Alumno> EstudiantesAprobados = c.AlumnosAprobados(CursoAlumnos);
