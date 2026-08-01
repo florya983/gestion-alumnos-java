@@ -1,5 +1,5 @@
 
-package beeginerstudentssystem;
+package beginnerstudentssystem;
 
 import java.util.ArrayList;
 import java.util.List;
