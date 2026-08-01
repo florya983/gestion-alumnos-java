@@ -1,5 +1,5 @@
 
- package beeginerstudentssystem;
+package beeginerstudentssystem;
 
 public class Student {
     String name;
