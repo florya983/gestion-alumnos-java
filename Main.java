@@ -1,4 +1,4 @@
-package beeginerstudentssystem;
+package beginnerstudentssystem;
 
 import java.util.*;
 
