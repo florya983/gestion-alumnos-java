@@ -1,8 +1,6 @@
 
 BEGINNER STUDENTS SYSTEM 
 
-Java application for managing students in a course.
-
 
 ##Features
 
@@ -20,8 +18,5 @@ Identify passing students
 Display a list of all students
 
 
-##Technologies
 
-
-Java(OOP)
 
